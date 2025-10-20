@@ -1,0 +1,44 @@
+{
+  // 📦 Format otomatis saat save
+  "editor.formatOnSave": true,
+
+  // ✨ Gunakan Dart formatter untuk Flutter project
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": true , 
+      "source.fixAll": true
+    }
+  },
+
+  // 🔍 Auto import dan quick fix suggestion
+  "dart.completeFunctionCalls": true,
+  "dart.previewFlutterUiGuides": true,
+  "dart.lineLength": 100,
+
+  // 📚 Aktifkan hints & code lens
+  "dart.showTodos": true,
+  "dart.analysisExcludedFolders": [
+    "build/",
+    ".dart_tool/"
+  ],
+
+  // ⚙️ Auto suggestion dari snippet constants
+  "editor.snippetSuggestions": "top",
+
+  // 🧹 Jalankan linter otomatis
+  "dart.analysisServerFolding": true,
+
+  // ✅ Menampilkan dokumentasi saat hover
+  "editor.hover.enabled": true,
+
+  // 🛠️ Auto import & remove unused
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true,
+    "source.fixAll": true
+  },
+
+  // 📁 Gunakan relative import (bukan package import)
+  "dart.imports.sort": "members",
+  "dart.imports.prefixWithSelf": false
+}
